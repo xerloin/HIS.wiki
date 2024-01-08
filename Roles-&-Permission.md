@@ -1,6 +1,4 @@
-# Hospital Information System
-
-## User and Permission
+# User and Permission
 
 Administrator
 
