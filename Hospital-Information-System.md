@@ -18,7 +18,7 @@
 
 ***
 
-## User & Permission
+## **User & Permission**
 
 * Administrator
 
@@ -86,7 +86,7 @@
 
 ***
 
-### Patient Registration & Data Management
+### **Patient Registration & Data Management**
 
 * Patient Registration Process
 
@@ -108,7 +108,7 @@
 
 ***
 
-#### Medical History & Record Management
+#### **Medical History & Record Management**
 
 * Storage of medical record
   
@@ -124,7 +124,7 @@
 
 ***
 
-##### Scheduling & Appointment Management
+##### **Scheduling & Appointment Management**
 
 * Appointment Scheduling
 
