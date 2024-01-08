@@ -1,4 +1,4 @@
-# Hospital Information System
+# Technical Specification Document - Hospital Information System
 
 1. **Introduction**
    - Hospital Information System (HIS) is integrated software solution designed to optimize management of various healthcare processes within hospital or medical facility.
@@ -7,7 +7,7 @@
    - Objective of HIS to efficently manage patient information, facilitate seamless communucation between hospital staff, and ensure accurates and accesible electronic health record.
 
 3. **Scope**
-   - the scope of work for Hospital Information System (HIS) is integration and implementation software solution to address the needs of a hospital or medical facility.
+   - the scope of work for Hospital Information System (HIS) develop software for integration of patient management, electronic medical record, appointment management and finance record.
 
 4. **Specification**
    - Front end application using next.js.
@@ -15,91 +15,101 @@
 
 5. **Workflow Hospital Information System**
 
-![Diagram V3](https://github.com/xerloin/HIS/assets/155693776/c59c2430-f9a1-4a28-a9d9-b11c451df378)
+![Workflow v4](https://github.com/xerloin/HIS/assets/155693776/3eb478ef-8e07-4d5a-b89c-f5b1fb059152)
 
 | No | Step | Details | Actor |
-| :---:| :---:| :---: | :---: |
-|1 | Registration | Patient registry for collecting demographic data name, date of birth, gender and medical record.| Pasient & Receptionist |
-|2 | Physician Scheduling | receptionist will make schedule for physician | Receptionist |
-|3 | Diagnose | diagnose health problem from patient| Physician |
-|4 | Treatment | physician do treatment from the result of diagnose | Physician |
-|5 | Hospitalization? | physician will determine patient needs hospitalization or not, if not patient get the prescription. | Physician |
+| :---:| :---| :--- | :---: |
+|1 | Registration | Patient registry for collecting demographic data name, date of birth, gender and medical record.| Patient & Receptionist |
+|2 | Doctor Scheduling | Receptionist will make schedule for doctor | Receptionist |
+|3 | Diagnose | Diagnose health problem from patient| Doctor |
+|4 | Treatment | Doctor do treatment from the result of diagnose | Doctor |
+|5 | Hospitalization? | Doctor will determine patient needs hospitalization or not, if not patient get the prescription | Doctor |
 |6 | Ward Appointment | Nurse will make appointment ward for patient | Nurse |
-|7 | Monitoring | physician will monitor patient health | Physician |
-|8 | Discharge | physician will determine patient healthy or not | Physician |
-|9 | Monitoring Pre Discharge | nurse will schedule periodic checkup after discharge | Nurse |
-|10 | Paymentt | payment after get billing information about ward, prescription, and diagnose fee. | Receptionist |
-|11 | Pengambilan Obat | after payment patient pick up the prescription | Patient |
+|7 | Monitoring | Doctor will monitor patient health | Doctor |
+|8 | Discharge | Doctor will determine patient healthy or not | Doctor |
+|9 | Monitoring Pre Discharge | Nurse will schedule periodic checkup after discharge | Nurse |
+|10 | Payment | Payment after get billing information about ward, prescription, and diagnose fee | Doctor |
+|11 | Pick up prescription | after payment patient pick up the prescription | Patient |
 
 ***
 
 ## **System Architecture**
 
-![system architecture v2](https://github.com/xerloin/HIS/assets/155693776/457f253a-32d6-4205-be00-e45323283bbb)
+![system architecture v3](https://github.com/xerloin/HIS/assets/155693776/edfb1b66-ce3b-43cf-8881-bb2365e13b27)
+
+***
 
 ### **User & Permission**
 
-* Administrator
+| Roles | Permission | Details |
+| :--- | :--- | :---: |
+| **Administrator** | User Management, System Configuration and Access Control | Create, modify, and deactivate user accounts, Assign and manage user roles, configure system settings, preferences, and defaults. Manage system integration, define and manage access control policies and assign permission to different roles. |
+| Doctor | Patient records, Appointment management, Diagnose, Treatment, and Medication Management | Access and update patient demographic information, View and edit electronic health records (EHR) and clinical notes, Schedule, reschedule, and cancel patient appointments, Access own and team's appointment schedules, Enter and update diagnoses, Develop and modify treatment plans, Prescribe medications ,View and manage medication history. |
+| Nurse | Patient Record, Appointment Management, Vital Signs and Measurement, and Medication Administration | Access and update patient demographic information, View and update electronic health records (EHR) and clinical notes, Schedule, reschedule, and cancel patient appointments, Access own and team's appointment schedules, Record and update vital signs and measurements, Access and update nursing notes.Record and update medication administration, View medication history. |
+| Receptionist | Patient Registration, Appointment Management, Billing and Invoicing | Register new patients and update demographic information, Verify insurance details, Schedule, reschedule, and cancel patient appointments, Access appointment schedules for providers, Generate and manage billing statements, and Verify insurance coverage. |
 
-  **User Management:**
+
+* **Administrator**
+
+  * User Management :
      - Create, modify, and deactivate user accounts.
      - Assign and manage user roles.
   
-  **System Configuration:**
+  * System Configuration :
      - Configure system settings, preferences, and defaults.
      - Manage system integrations.
 
-  **Access Control:**
+  * Access Control :
      - Define and manage access control policies.
      - Assign permissions to different user roles.
 
-* Healthcare Provider (Physician)
+* **Doctor**
 
-  **Patient Records:**
+  * Patient Records :
      - Access and update patient demographic information.
      - View and edit electronic health records (EHR) and clinical notes.
 
-  **Appointment Management:**
+  * Appointment Management :
      - Schedule, reschedule, and cancel patient appointments.
      - Access own and team's appointment schedules.
 
-  **Diagnoses and Treatment:**
+  * Diagnoses and Treatment :
      - Enter and update diagnoses.
      - Develop and modify treatment plans.
 
-  **Medication Management:**
+  * Medication Management :
      - Prescribe medications.
      - View and manage medication history.
     
-* Nurse
+* **Nurse**
 
-  **Patient Records:**
+  * Patient Records :
      - Access and update patient demographic information.
      - View and update electronic health records (EHR) and clinical notes.
   
-  **Appointment Management:**
+  * Appointment Management :
      - Schedule, reschedule, and cancel patient appointments.
      - Access own and team's appointment schedules.
 
-  **Vital Signs and Measurements:**
+  * Vital Signs and Measurements :
      - Record and update vital signs and measurements.
      - Access and update nursing notes.
 
-  **Medication Administration:**
+  * Medication Administration :
      - Record and update medication administration.
      - View medication history.
 
-* Front Desk Staff
+* **Front Desk Staff**
 
-  **Patient Registration:**
-      - Register new patients and update demographic information.
-      - Verify insurance details.
-        
-  **Appointment Management:**
+  * Patient Registration :
+     - Register new patients and update demographic information.
+     - Verify insurance details.
+     
+  * Appointment Management :
      - Schedule, reschedule, and cancel patient appointments.
      - Access appointment schedules for providers.
 
-  **Billing and Invoicing:**
+  * Billing and Invoicing :
      - Generate and manage billing statements.
      - Verify insurance coverage.
 
@@ -149,15 +159,15 @@
 
   **Feature appointment scheduling:**
     - Date & Time selection  : Allow staff or patient to choose preferred dates and time from available slots.
-    - Physician Selection    : Allow staff or patient to choose physician or department healthcare.
+    - Doctor Selection    : Allow staff or patient to choose doctor or department healthcare.
     - Automated Confirmation : send confirmation to patient for appointment via email or SMS.
 
 * Appointment Rescheduling
 
   **Features Rescheduling:**
     - Easy access        : give simple process for patient or staff to change appointment details.
-    - Availability Check : display available date and time physician for rescheduling.
-    - Automated updates  : send update appointment update and confirmation to patient and physician.
+    - Availability Check : display available date and time Doctor for rescheduling.
+    - Automated updates  : send update appointment update and confirmation to patient and doctor.
 
 * Appointment Cancellations
 
