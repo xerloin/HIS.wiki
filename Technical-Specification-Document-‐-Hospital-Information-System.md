@@ -46,72 +46,7 @@
 | **Administrator** | User Management, System Configuration and Access Control | Create, modify, and deactivate user accounts, Assign and manage user roles, configure system settings, preferences, and defaults. Manage system integration, define and manage access control policies and assign permission to different roles. |
 | Doctor | Patient records, Appointment management, Diagnose, Treatment, and Medication Management | Access and update patient demographic information, View and edit electronic health records (EHR) and clinical notes, Schedule, reschedule, and cancel patient appointments, Access own and team's appointment schedules, Enter and update diagnoses, Develop and modify treatment plans, Prescribe medications ,View and manage medication history. |
 | Nurse | Patient Record, Appointment Management, Vital Signs and Measurement, and Medication Administration | Access and update patient demographic information, View and update electronic health records (EHR) and clinical notes, Schedule, reschedule, and cancel patient appointments, Access own and team's appointment schedules, Record and update vital signs and measurements, Access and update nursing notes.Record and update medication administration, View medication history. |
-| Receptionist | Patient Registration, Appointment Management, Billing and Invoicing | Register new patients and update demographic information, Verify insurance details, Schedule, reschedule, and cancel patient appointments, Access appointment schedules for providers, Generate and manage billing statements, and Verify insurance coverage. |
-
-
-* **Administrator**
-
-  * User Management :
-     - Create, modify, and deactivate user accounts.
-     - Assign and manage user roles.
-  
-  * System Configuration :
-     - Configure system settings, preferences, and defaults.
-     - Manage system integrations.
-
-  * Access Control :
-     - Define and manage access control policies.
-     - Assign permissions to different user roles.
-
-* **Doctor**
-
-  * Patient Records :
-     - Access and update patient demographic information.
-     - View and edit electronic health records (EHR) and clinical notes.
-
-  * Appointment Management :
-     - Schedule, reschedule, and cancel patient appointments.
-     - Access own and team's appointment schedules.
-
-  * Diagnoses and Treatment :
-     - Enter and update diagnoses.
-     - Develop and modify treatment plans.
-
-  * Medication Management :
-     - Prescribe medications.
-     - View and manage medication history.
-    
-* **Nurse**
-
-  * Patient Records :
-     - Access and update patient demographic information.
-     - View and update electronic health records (EHR) and clinical notes.
-  
-  * Appointment Management :
-     - Schedule, reschedule, and cancel patient appointments.
-     - Access own and team's appointment schedules.
-
-  * Vital Signs and Measurements :
-     - Record and update vital signs and measurements.
-     - Access and update nursing notes.
-
-  * Medication Administration :
-     - Record and update medication administration.
-     - View medication history.
-
-* **Front Desk Staff**
-
-  * Patient Registration :
-     - Register new patients and update demographic information.
-     - Verify insurance details.
-     
-  * Appointment Management :
-     - Schedule, reschedule, and cancel patient appointments.
-     - Access appointment schedules for providers.
-
-  * Billing and Invoicing :
-     - Generate and manage billing statements.
-     - Verify insurance coverage.
+| Receptionist/Cashier | Patient Registration, Appointment Management, Billing and Invoicing | Register new patients and update demographic information, Verify insurance details, Schedule, reschedule, and cancel patient appointments, Access appointment schedules for providers, Generate and manage billing statements, and Verify insurance coverage. |
 
 ***
 
