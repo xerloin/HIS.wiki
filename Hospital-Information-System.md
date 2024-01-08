@@ -1,7 +1,7 @@
 # Hospital Information System
 
 1. **Introduction**
-   - Hospital Information System (HIS) is integrated software solution designed to optimize management of various healthcare processes within hospital or medical facility
+   - Hospital Information System (HIS) is integrated software solution designed to optimize management of various healthcare processes within hospital or medical facility.
 
 2. **Objective**
    - Objective of HIS to efficently manage patient information, facilitate seamless communucation between hospital staff, and ensure accurates and accesible electronic health record.
@@ -10,8 +10,8 @@
    - the scope of work for Hospital Information System (HIS) is integration and implementation software solution to address the needs of a hospital or medical facility.
 
 4. **Specification**
-   - Front end application using next.js
-   - Back end application using Golang
+   - Front end application using next.js.
+   - Back end application using Golang.
 
 5. **Workflow Hospital Information System**
 
